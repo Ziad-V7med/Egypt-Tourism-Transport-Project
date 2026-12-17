@@ -1,0 +1,17 @@
+# QGIS temporary & backup files 
+*.qgs~
+*.qgz~
+*_attachments.zip
+*.qgis-cache
+
+# GeoPackage temporary files
+*.gpkg-shm
+*.gpkg-wal
+
+# OS temporary files 
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# IDE / Editors 
+.vscode/
