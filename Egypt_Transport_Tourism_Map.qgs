@@ -1,5 +1,5 @@
 <!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
-<qgis projectname="" saveDateTime="2026-12-17T10:40:15" saveUser="NUMBER ONE" saveUserFull="NUMBER ONE" version="4.2.3-Belém do Pará">
+<qgis projectname="" saveDateTime="2026-12-17T11:58:27" saveUser="Zeyad_Mahmoud" saveUserFull="Zeyad_Mahmoud" version="4.4.0-Auckland">
   <homePath path=""/>
   <title></title>
   <transaction mode="Disabled"/>
@@ -35,6 +35,11 @@
     <customproperties>
       <Option/>
     </customproperties>
+    <layer-tree-layer checked="Qt::Checked" expanded="1" id="Landmarks_4cc88e74_71ca_4995_9300_97cf49722aa9" legend_exp="" legend_split_behavior="0" name="Landmarks" patch_size="-1,-1" providerKey="ogr" source="./Layers/Landmarks/Landmarks.shp">
+      <customproperties>
+        <Option/>
+      </customproperties>
+    </layer-tree-layer>
     <layer-tree-layer checked="Qt::Checked" expanded="1" id="ADM_ADM_1_4fbd9fd1_5762_44aa_b0df_14aebbf45fa2" legend_exp="" legend_split_behavior="0" name="gadm41_EGY — ADM_ADM_1" patch_size="-1,-1" providerKey="ogr" source="./Layers/Basemap/gadm41_EGY.gpkg|layername=ADM_ADM_1">
       <customproperties>
         <Option/>
@@ -42,11 +47,13 @@
     </layer-tree-layer>
     <custom-order enabled="0">
       <item>ADM_ADM_1_4fbd9fd1_5762_44aa_b0df_14aebbf45fa2</item>
+      <item>Landmarks_4cc88e74_71ca_4995_9300_97cf49722aa9</item>
     </custom-order>
   </layer-tree-group>
   <snapping-settings enabled="0" intersection-snapping="0" maxScale="0" minScale="0" mode="2" scaleDependencyMode="0" self-snapping="0" tolerance="12" type="1" unit="1">
     <individual-layer-settings>
       <layer-setting enabled="1" id="ADM_ADM_1_4fbd9fd1_5762_44aa_b0df_14aebbf45fa2" maxScale="0" minScale="0" tolerance="12" type="1" units="1"/>
+      <layer-setting enabled="1" id="Landmarks_4cc88e74_71ca_4995_9300_97cf49722aa9" maxScale="0" minScale="0" tolerance="12" type="1" units="1"/>
     </individual-layer-settings>
   </snapping-settings>
   <relations/>
@@ -54,10 +61,10 @@
   <mapcanvas annotationsVisible="1" name="theMapCanvas">
     <units>degrees</units>
     <extent>
-      <xmin>23.98925742180072618</xmin>
-      <ymin>21.39903403021133954</ymin>
-      <xmax>36.11743972125066193</xmax>
-      <ymax>31.83868869376127719</ymax>
+      <xmin>24.61425426872703781</xmin>
+      <ymin>21.69232971318522729</ymin>
+      <xmax>37.25014813263061342</xmax>
+      <ymax>32.5690105749504113</ymax>
     </extent>
     <rotation>0</rotation>
     <destinationsrs>
@@ -78,6 +85,11 @@
   </mapcanvas>
   <projectModels/>
   <legend updateDrawingOrder="true">
+    <legendlayer checked="Qt::Checked" drawingOrder="-1" name="Landmarks" open="true" showFeatureCount="0">
+      <filegroup hidden="false" open="true">
+        <legendlayerfile isInOverview="0" layerid="Landmarks_4cc88e74_71ca_4995_9300_97cf49722aa9" visible="1"/>
+      </filegroup>
+    </legendlayer>
     <legendlayer checked="Qt::Checked" drawingOrder="-1" name="gadm41_EGY — ADM_ADM_1" open="true" showFeatureCount="0">
       <filegroup hidden="false" open="true">
         <legendlayerfile isInOverview="0" layerid="ADM_ADM_1_4fbd9fd1_5762_44aa_b0df_14aebbf45fa2" visible="1"/>
@@ -85,6 +97,43 @@
     </legendlayer>
   </legend>
   <mapViewDocks/>
+  <mapcanvas annotationsVisible="1" name="mAreaCanvas">
+    <units>degrees</units>
+    <extent>
+      <xmin>179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368</xmin>
+      <ymin>179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368</ymin>
+      <xmax>-179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368</xmax>
+      <ymax>-179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368</ymax>
+    </extent>
+    <rotation>0</rotation>
+    <destinationsrs>
+      <spatialrefsys nativeFormat="Wkt">
+        <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
+        <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+        <srsid>3452</srsid>
+        <srid>4326</srid>
+        <authid>EPSG:4326</authid>
+        <description>WGS 84</description>
+        <projectionacronym>longlat</projectionacronym>
+        <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+        <geographicflag>true</geographicflag>
+      </spatialrefsys>
+    </destinationsrs>
+    <rendermaptile>0</rendermaptile>
+    <expressionContextScope/>
+  </mapcanvas>
+  <mapcanvas annotationsVisible="1" name="mMapCanvas">
+    <units>unknown</units>
+    <extent>
+      <xmin>179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368</xmin>
+      <ymin>179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368</ymin>
+      <xmax>-179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368</xmax>
+      <ymax>-179769313486231570814527423731704356798070567525844996598917476803157260780028538760589558632766878171540458953514382464234321326889464182768467546703537516986049910576551282076245490090389328944075868508455133942304583236903222948165808559332123348274797826204144723168738177180919299881250404026184124858368</ymax>
+    </extent>
+    <rotation>0</rotation>
+    <rendermaptile>0</rendermaptile>
+    <expressionContextScope/>
+  </mapcanvas>
   <main-annotation-layer autoRefreshMode="Disabled" autoRefreshTime="0" hasScaleBasedVisibilityFlag="0" layerType="Annotation" legendPlaceholderImage="" maxScale="0" minScale="1e+08" refreshOnNotifyEnabled="0" refreshOnNotifyMessage="" styleCategories="AllStyleCategories" type="annotation">
     <id>Annotations_8c05ffe2_e7cb_4e05_9853_10f3a2a7a286</id>
     <datasource></datasource>
@@ -578,8 +627,8 @@
             <Option type="QString" value="COALESCE( &quot;NAME_1&quot;, '&lt;NULL>' )"/>
           </Option>
           <Option name="embeddedWidgets/count" type="int" value="0"/>
-          <Option name="variableNames"/>
-          <Option name="variableValues"/>
+          <Option name="variableNames" type="invalid"/>
+          <Option name="variableValues" type="invalid"/>
         </Option>
       </customproperties>
       <blendMode>0</blendMode>
@@ -591,7 +640,7 @@
           <Option name="QgsGeometryGapCheck" type="Map">
             <Option name="allowedGapsBuffer" type="double" value="0"/>
             <Option name="allowedGapsEnabled" type="bool" value="false"/>
-            <Option name="allowedGapsLayer" type="QString" value=""/>
+            <Option name="allowedGapsLayer" type="invalid"/>
           </Option>
         </checkConfiguration>
       </geometryOptions>
@@ -836,121 +885,998 @@ def my_form_open(dialog, layer, feature):
       <previewExpression>COALESCE( "NAME_1", '&lt;NULL>' )</previewExpression>
       <mapTip enabled="1"></mapTip>
     </maplayer>
+    <maplayer autoRefreshMode="Disabled" autoRefreshTime="0" geometry="Point" hasScaleBasedVisibilityFlag="0" labelsEnabled="0" layerType="Vector" legendPlaceholderImage="" maxScale="0" minScale="100000000" readOnly="0" refreshOnNotifyEnabled="0" refreshOnNotifyMessage="" simplifyAlgorithm="0" simplifyDrawingHints="1" simplifyDrawingTol="1" simplifyLocal="1" simplifyMaxScale="1" styleCategories="AllStyleCategories" symbologyReferenceScale="-1" type="vector" wkbType="Point">
+      <extent>
+        <xmin>25.55286999999999864</xmin>
+        <ymin>22.33722200000000058</ymin>
+        <xmax>33.94740900000000039</xmax>
+        <ymax>31.25</ymax>
+      </extent>
+      <wgs84extent>
+        <xmin>25.55286999999999864</xmin>
+        <ymin>22.33722200000000058</ymin>
+        <xmax>33.94740900000000039</xmax>
+        <ymax>31.25</ymax>
+      </wgs84extent>
+      <id>Landmarks_4cc88e74_71ca_4995_9300_97cf49722aa9</id>
+      <datasource>./Layers/Landmarks/Landmarks.shp</datasource>
+      <layername>Landmarks</layername>
+      <srs>
+        <spatialrefsys nativeFormat="Wkt">
+          <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
+          <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+          <srsid>3452</srsid>
+          <srid>4326</srid>
+          <authid>EPSG:4326</authid>
+          <description>WGS 84</description>
+          <projectionacronym>longlat</projectionacronym>
+          <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+          <geographicflag>true</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier></identifier>
+        <parentidentifier></parentidentifier>
+        <language></language>
+        <type></type>
+        <title></title>
+        <abstract></abstract>
+        <links/>
+        <dates/>
+        <fees></fees>
+        <encoding></encoding>
+        <crs>
+          <spatialrefsys nativeFormat="Wkt">
+            <wkt></wkt>
+            <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+            <srsid>0</srsid>
+            <srid>0</srid>
+            <authid></authid>
+            <description></description>
+            <projectionacronym></projectionacronym>
+            <ellipsoidacronym></ellipsoidacronym>
+            <geographicflag>false</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent/>
+      </resourceMetadata>
+      <provider encoding="UTF-8">ogr</provider>
+      <vectorjoins/>
+      <layerDependencies/>
+      <dataDependencies/>
+      <expressionfields/>
+      <map-layer-style-manager current="default">
+        <map-layer-style name="default"/>
+      </map-layer-style-manager>
+      <auxiliaryLayer/>
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+        <Private>0</Private>
+      </flags>
+      <temporal accumulate="0" durationField="" durationUnit="min" enabled="0" endExpression="" endField="" fixedDuration="0" limitMode="0" mode="0" startExpression="" startField="">
+        <fixedRange>
+          <start></start>
+          <end></end>
+        </fixedRange>
+      </temporal>
+      <elevation binding="Centroid" clamping="Terrain" customToleranceEnabled="0" extrusion="0" extrusionEnabled="0" respectLayerSymbol="1" showMarkerSymbolInSurfacePlots="0" symbology="Line" type="IndividualFeatures" zoffset="0" zscale="1">
+        <data-defined-properties>
+          <Option type="Map">
+            <Option name="name" type="QString" value=""/>
+            <Option name="properties"/>
+            <Option name="type" type="QString" value="collection"/>
+          </Option>
+        </data-defined-properties>
+        <profileLineSymbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="" type="line">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleLine" enabled="1" id="{a7aa3af6-7347-4245-8c11-102914dda1bf}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="align_dash_pattern" type="QString" value="0"/>
+                <Option name="capstyle" type="QString" value="square"/>
+                <Option name="customdash" type="QString" value="5;2"/>
+                <Option name="customdash_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="customdash_unit" type="QString" value="MM"/>
+                <Option name="dash_pattern_offset" type="QString" value="0"/>
+                <Option name="dash_pattern_offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="dash_pattern_offset_unit" type="QString" value="MM"/>
+                <Option name="draw_inside_polygon" type="QString" value="0"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="line_color" type="QString" value="243,166,178,255,rgb:0.9529412,0.6509804,0.6980392,1"/>
+                <Option name="line_style" type="QString" value="solid"/>
+                <Option name="line_width" type="QString" value="0.6"/>
+                <Option name="line_width_unit" type="QString" value="MM"/>
+                <Option name="offset" type="QString" value="0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="ring_filter" type="QString" value="0"/>
+                <Option name="trim_distance_end" type="QString" value="0"/>
+                <Option name="trim_distance_end_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="trim_distance_end_unit" type="QString" value="MM"/>
+                <Option name="trim_distance_start" type="QString" value="0"/>
+                <Option name="trim_distance_start_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="trim_distance_start_unit" type="QString" value="MM"/>
+                <Option name="tweak_dash_pattern_on_corners" type="QString" value="0"/>
+                <Option name="use_custom_dash" type="QString" value="0"/>
+                <Option name="width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileLineSymbol>
+        <profileFillSymbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="" type="fill">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleFill" enabled="1" id="{cdd918ed-cda2-49be-8ba5-c3a7cd10723e}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="color" type="QString" value="243,166,178,255,rgb:0.9529412,0.6509804,0.6980392,1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="174,119,127,255,rgb:0.6806592,0.4649729,0.4985885,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.2"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="style" type="QString" value="solid"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileFillSymbol>
+        <profileMarkerSymbol>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="" type="marker">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleMarker" enabled="1" id="{0f87ae12-fca0-48cc-9b4f-2c04a2de1f90}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="angle" type="QString" value="0"/>
+                <Option name="cap_style" type="QString" value="square"/>
+                <Option name="color" type="QString" value="243,166,178,255,rgb:0.9529412,0.6509804,0.6980392,1"/>
+                <Option name="horizontal_anchor_point" type="QString" value="1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="name" type="QString" value="diamond"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="174,119,127,255,rgb:0.6806592,0.4649729,0.4985885,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0.2"/>
+                <Option name="outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="scale_method" type="QString" value="diameter"/>
+                <Option name="size" type="QString" value="3"/>
+                <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="size_unit" type="QString" value="MM"/>
+                <Option name="vertical_anchor_point" type="QString" value="1"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileMarkerSymbol>
+      </elevation>
+      <renderer-v2 enableorderby="0" forceraster="0" referencescale="-1" symbollevels="0" type="singleSymbol">
+        <symbols>
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="0" type="marker">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option name="name" type="QString" value=""/>
+                <Option name="properties"/>
+                <Option name="type" type="QString" value="collection"/>
+              </Option>
+            </data_defined_properties>
+            <layer class="SimpleMarker" enabled="1" id="{8167201f-5d15-4833-bc62-3c70f578098c}" locked="0" pass="0">
+              <Option type="Map">
+                <Option name="angle" type="QString" value="0"/>
+                <Option name="cap_style" type="QString" value="square"/>
+                <Option name="color" type="QString" value="114,155,111,255,rgb:0.4470588,0.6078432,0.4352941,1"/>
+                <Option name="horizontal_anchor_point" type="QString" value="1"/>
+                <Option name="joinstyle" type="QString" value="bevel"/>
+                <Option name="name" type="QString" value="circle"/>
+                <Option name="offset" type="QString" value="0,0"/>
+                <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="offset_unit" type="QString" value="MM"/>
+                <Option name="outline_color" type="QString" value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1"/>
+                <Option name="outline_style" type="QString" value="solid"/>
+                <Option name="outline_width" type="QString" value="0"/>
+                <Option name="outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="outline_width_unit" type="QString" value="MM"/>
+                <Option name="scale_method" type="QString" value="diameter"/>
+                <Option name="size" type="QString" value="2"/>
+                <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+                <Option name="size_unit" type="QString" value="MM"/>
+                <Option name="vertical_anchor_point" type="QString" value="1"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option name="name" type="QString" value=""/>
+                  <Option name="properties"/>
+                  <Option name="type" type="QString" value="collection"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <rotation/>
+        <sizescale/>
+        <data-defined-properties>
+          <Option type="Map">
+            <Option name="name" type="QString" value=""/>
+            <Option name="properties"/>
+            <Option name="type" type="QString" value="collection"/>
+          </Option>
+        </data-defined-properties>
+      </renderer-v2>
+      <selection mode="Default">
+        <selectionColor invalid="1"/>
+      </selection>
+      <customproperties>
+        <Option type="Map">
+          <Option name="dualview/previewExpressions" type="List">
+            <Option type="QString" value="COALESCE( &quot;Name&quot;, '&lt;NULL>' )"/>
+            <Option type="QString" value=""/>
+            <Option type="QString" value="COALESCE( &quot;Name&quot;, '&lt;NULL>' )"/>
+            <Option type="QString" value="COALESCE( &quot;Name&quot;, '&lt;NULL>' )"/>
+            <Option type="invalid"/>
+          </Option>
+        </Option>
+      </customproperties>
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <geometryOptions geometryPrecision="0" removeDuplicateNodes="0">
+        <activeChecks type="StringList">
+          <Option type="QString" value=""/>
+        </activeChecks>
+        <checkConfiguration/>
+      </geometryOptions>
+      <legend showLabelLegend="0" type="default-vector"/>
+      <referencedLayers/>
+      <referencingLayers/>
+      <fieldConfiguration>
+        <field configurationFlags="0" name="Id">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="Name">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="Type">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="0" name="Gov">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias field="Id" index="0" name=""/>
+        <alias field="Name" index="1" name=""/>
+        <alias field="Type" index="2" name=""/>
+        <alias field="Gov" index="3" name=""/>
+      </aliases>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="Id"/>
+        <default applyOnUpdate="0" expression="" field="Name"/>
+        <default applyOnUpdate="0" expression="" field="Type"/>
+        <default applyOnUpdate="0" expression="" field="Gov"/>
+      </defaults>
+      <constraints>
+        <constraint constraints="0" exp_strength="0" field="Id" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="Name" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="Type" notnull_strength="0" unique_strength="0"/>
+        <constraint constraints="0" exp_strength="0" field="Gov" notnull_strength="0" unique_strength="0"/>
+      </constraints>
+      <constraintExpressions>
+        <constraint desc="" exp="" field="Id"/>
+        <constraint desc="" exp="" field="Name"/>
+        <constraint desc="" exp="" field="Type"/>
+        <constraint desc="" exp="" field="Gov"/>
+      </constraintExpressions>
+      <expressionfields/>
+      <attributeactions>
+        <defaultAction key="Canvas" value="{00000000-0000-0000-0000-000000000000}"/>
+      </attributeactions>
+      <attributetableconfig actionWidgetStyle="dropDown" sortExpression="" sortOrder="0">
+        <columns>
+          <column hidden="0" name="Id" type="field" width="-1"/>
+          <column hidden="0" name="Name" type="field" width="-1"/>
+          <column hidden="0" name="Type" type="field" width="-1"/>
+          <column hidden="0" name="Gov" type="field" width="-1"/>
+          <column hidden="1" type="actions" width="0"/>
+        </columns>
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles/>
+        <fieldstyles/>
+      </conditionalstyles>
+      <storedexpressions/>
+      <editform tolerant="1"></editform>
+      <editforminit/>
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath></editforminitfilepath>
+      <editforminitcode><![CDATA[]]></editforminitcode>
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable/>
+      <labelOnTop/>
+      <reuseLastValuePolicy/>
+      <dataDefinedFieldProperties/>
+      <widgets/>
+      <previewExpression></previewExpression>
+      <mapTip enabled="1"></mapTip>
+    </maplayer>
   </projectlayers>
   <layerorder>
     <layer id="ADM_ADM_1_4fbd9fd1_5762_44aa_b0df_14aebbf45fa2"/>
+    <layer id="Landmarks_4cc88e74_71ca_4995_9300_97cf49722aa9"/>
   </layerorder>
   <labelEngineSettings/>
   <properties name="properties">
     <properties name="Digitizing">
       <properties name="AvoidIntersectionsMode" type="int">0</properties>
+      <AvoidIntersectionsMode type="int">0</AvoidIntersectionsMode>
     </properties>
+    <Digitizing>
+      <properties name="AvoidIntersectionsMode" type="int">0</properties>
+      <AvoidIntersectionsMode type="int">0</AvoidIntersectionsMode>
+    </Digitizing>
     <properties name="Gui">
       <properties name="CanvasColorBluePart" type="int">255</properties>
+      <CanvasColorBluePart type="int">255</CanvasColorBluePart>
       <properties name="CanvasColorGreenPart" type="int">255</properties>
+      <CanvasColorGreenPart type="int">255</CanvasColorGreenPart>
       <properties name="CanvasColorRedPart" type="int">255</properties>
+      <CanvasColorRedPart type="int">255</CanvasColorRedPart>
       <properties name="SelectionColorAlphaPart" type="int">255</properties>
+      <SelectionColorAlphaPart type="int">255</SelectionColorAlphaPart>
       <properties name="SelectionColorBluePart" type="int">0</properties>
+      <SelectionColorBluePart type="int">0</SelectionColorBluePart>
       <properties name="SelectionColorGreenPart" type="int">255</properties>
+      <SelectionColorGreenPart type="int">255</SelectionColorGreenPart>
       <properties name="SelectionColorRedPart" type="int">255</properties>
+      <SelectionColorRedPart type="int">255</SelectionColorRedPart>
     </properties>
+    <Gui>
+      <properties name="CanvasColorBluePart" type="int">255</properties>
+      <CanvasColorBluePart type="int">255</CanvasColorBluePart>
+      <properties name="CanvasColorGreenPart" type="int">255</properties>
+      <CanvasColorGreenPart type="int">255</CanvasColorGreenPart>
+      <properties name="CanvasColorRedPart" type="int">255</properties>
+      <CanvasColorRedPart type="int">255</CanvasColorRedPart>
+      <properties name="SelectionColorAlphaPart" type="int">255</properties>
+      <SelectionColorAlphaPart type="int">255</SelectionColorAlphaPart>
+      <properties name="SelectionColorBluePart" type="int">0</properties>
+      <SelectionColorBluePart type="int">0</SelectionColorBluePart>
+      <properties name="SelectionColorGreenPart" type="int">255</properties>
+      <SelectionColorGreenPart type="int">255</SelectionColorGreenPart>
+      <properties name="SelectionColorRedPart" type="int">255</properties>
+      <SelectionColorRedPart type="int">255</SelectionColorRedPart>
+    </Gui>
     <properties name="Legend">
       <properties name="filterByMap" type="bool">false</properties>
+      <filterByMap type="bool">false</filterByMap>
     </properties>
+    <Legend>
+      <properties name="filterByMap" type="bool">false</properties>
+      <filterByMap type="bool">false</filterByMap>
+    </Legend>
     <properties name="Macros">
       <properties name="pythonCode" type="QString"></properties>
+      <pythonCode type="QString"></pythonCode>
     </properties>
+    <Macros>
+      <properties name="pythonCode" type="QString"></properties>
+      <pythonCode type="QString"></pythonCode>
+    </Macros>
     <properties name="Measure">
       <properties name="Ellipsoid" type="QString">EPSG:7030</properties>
+      <Ellipsoid type="QString">EPSG:7030</Ellipsoid>
     </properties>
+    <Measure>
+      <properties name="Ellipsoid" type="QString">EPSG:7030</properties>
+      <Ellipsoid type="QString">EPSG:7030</Ellipsoid>
+    </Measure>
     <properties name="Measurement">
       <properties name="AreaUnits" type="QString">m2</properties>
+      <AreaUnits type="QString">m2</AreaUnits>
       <properties name="DistanceUnits" type="QString">meters</properties>
+      <DistanceUnits type="QString">meters</DistanceUnits>
       <properties name="ScaleMethod" type="QString">HorizontalMiddle</properties>
+      <ScaleMethod type="QString">HorizontalMiddle</ScaleMethod>
     </properties>
+    <Measurement>
+      <properties name="AreaUnits" type="QString">m2</properties>
+      <AreaUnits type="QString">m2</AreaUnits>
+      <properties name="DistanceUnits" type="QString">meters</properties>
+      <DistanceUnits type="QString">meters</DistanceUnits>
+      <properties name="ScaleMethod" type="QString">HorizontalMiddle</properties>
+      <ScaleMethod type="QString">HorizontalMiddle</ScaleMethod>
+    </Measurement>
     <properties name="PAL">
       <properties name="CandidatesLinePerCM" type="double">5</properties>
+      <CandidatesLinePerCM type="double">5</CandidatesLinePerCM>
       <properties name="CandidatesPolygonPerCM" type="double">2.5</properties>
+      <CandidatesPolygonPerCM type="double">2.5</CandidatesPolygonPerCM>
       <properties name="DrawLabelMetrics" type="bool">false</properties>
+      <DrawLabelMetrics type="bool">false</DrawLabelMetrics>
       <properties name="DrawRectOnly" type="bool">false</properties>
+      <DrawRectOnly type="bool">false</DrawRectOnly>
       <properties name="DrawUnplaced" type="bool">false</properties>
+      <DrawUnplaced type="bool">false</DrawUnplaced>
       <properties name="PlacementEngineVersion" type="int">1</properties>
+      <PlacementEngineVersion type="int">1</PlacementEngineVersion>
       <properties name="SearchMethod" type="int">0</properties>
+      <SearchMethod type="int">0</SearchMethod>
       <properties name="ShowingAllLabels" type="bool">false</properties>
+      <ShowingAllLabels type="bool">false</ShowingAllLabels>
       <properties name="ShowingCandidates" type="bool">false</properties>
+      <ShowingCandidates type="bool">false</ShowingCandidates>
       <properties name="ShowingPartialsLabels" type="bool">true</properties>
+      <ShowingPartialsLabels type="bool">true</ShowingPartialsLabels>
       <properties name="TextFormat" type="int">0</properties>
+      <TextFormat type="int">0</TextFormat>
       <properties name="UnplacedColor" type="QString">255,0,0,255,rgb:1,0,0,1</properties>
+      <UnplacedColor type="QString">255,0,0,255,rgb:1,0,0,1</UnplacedColor>
     </properties>
+    <PAL>
+      <properties name="CandidatesLinePerCM" type="double">5</properties>
+      <CandidatesLinePerCM type="double">5</CandidatesLinePerCM>
+      <properties name="CandidatesPolygonPerCM" type="double">2.5</properties>
+      <CandidatesPolygonPerCM type="double">2.5</CandidatesPolygonPerCM>
+      <properties name="DrawLabelMetrics" type="bool">false</properties>
+      <DrawLabelMetrics type="bool">false</DrawLabelMetrics>
+      <properties name="DrawRectOnly" type="bool">false</properties>
+      <DrawRectOnly type="bool">false</DrawRectOnly>
+      <properties name="DrawUnplaced" type="bool">false</properties>
+      <DrawUnplaced type="bool">false</DrawUnplaced>
+      <properties name="PlacementEngineVersion" type="int">1</properties>
+      <PlacementEngineVersion type="int">1</PlacementEngineVersion>
+      <properties name="SearchMethod" type="int">0</properties>
+      <SearchMethod type="int">0</SearchMethod>
+      <properties name="ShowingAllLabels" type="bool">false</properties>
+      <ShowingAllLabels type="bool">false</ShowingAllLabels>
+      <properties name="ShowingCandidates" type="bool">false</properties>
+      <ShowingCandidates type="bool">false</ShowingCandidates>
+      <properties name="ShowingPartialsLabels" type="bool">true</properties>
+      <ShowingPartialsLabels type="bool">true</ShowingPartialsLabels>
+      <properties name="TextFormat" type="int">0</properties>
+      <TextFormat type="int">0</TextFormat>
+      <properties name="UnplacedColor" type="QString">255,0,0,255,rgb:1,0,0,1</properties>
+      <UnplacedColor type="QString">255,0,0,255,rgb:1,0,0,1</UnplacedColor>
+    </PAL>
     <properties name="Paths">
       <properties name="Absolute" type="bool">false</properties>
+      <Absolute type="bool">false</Absolute>
     </properties>
+    <Paths>
+      <properties name="Absolute" type="bool">false</properties>
+      <Absolute type="bool">false</Absolute>
+    </Paths>
     <properties name="PositionPrecision">
       <properties name="Automatic" type="bool">true</properties>
+      <Automatic type="bool">true</Automatic>
       <properties name="DecimalPlaces" type="int">2</properties>
+      <DecimalPlaces type="int">2</DecimalPlaces>
     </properties>
+    <PositionPrecision>
+      <properties name="Automatic" type="bool">true</properties>
+      <Automatic type="bool">true</Automatic>
+      <properties name="DecimalPlaces" type="int">2</properties>
+      <DecimalPlaces type="int">2</DecimalPlaces>
+    </PositionPrecision>
     <properties name="RenderMapTile" type="bool">false</properties>
+    <RenderMapTile type="bool">false</RenderMapTile>
     <properties name="SpatialRefSys">
       <properties name="ProjectionsEnabled" type="int">1</properties>
+      <ProjectionsEnabled type="int">1</ProjectionsEnabled>
     </properties>
+    <SpatialRefSys>
+      <properties name="ProjectionsEnabled" type="int">1</properties>
+      <ProjectionsEnabled type="int">1</ProjectionsEnabled>
+    </SpatialRefSys>
     <properties name="WCSLayers" type="QStringList"/>
+    <WCSLayers type="QStringList"/>
     <properties name="WCSUrl" type="QString"></properties>
+    <WCSUrl type="QString"></WCSUrl>
     <properties name="WFSLayers" type="QStringList"/>
+    <WFSLayers type="QStringList"/>
     <properties name="WFSTLayers">
       <properties name="Delete" type="QStringList"/>
+      <Delete type="QStringList"/>
       <properties name="Insert" type="QStringList"/>
+      <Insert type="QStringList"/>
       <properties name="Update" type="QStringList"/>
+      <Update type="QStringList"/>
     </properties>
+    <WFSTLayers>
+      <properties name="Delete" type="QStringList"/>
+      <Delete type="QStringList"/>
+      <properties name="Insert" type="QStringList"/>
+      <Insert type="QStringList"/>
+      <properties name="Update" type="QStringList"/>
+      <Update type="QStringList"/>
+    </WFSTLayers>
     <properties name="WFSUrl" type="QString"></properties>
+    <WFSUrl type="QString"></WFSUrl>
     <properties name="WMSAccessConstraints" type="QString">None</properties>
+    <WMSAccessConstraints type="QString">None</WMSAccessConstraints>
     <properties name="WMSAddLayerGroupsLegendGraphic" type="bool">false</properties>
+    <WMSAddLayerGroupsLegendGraphic type="bool">false</WMSAddLayerGroupsLegendGraphic>
     <properties name="WMSAddWktGeometry" type="bool">false</properties>
+    <WMSAddWktGeometry type="bool">false</WMSAddWktGeometry>
     <properties name="WMSContactMail" type="QString"></properties>
+    <WMSContactMail type="QString"></WMSContactMail>
     <properties name="WMSContactOrganization" type="QString"></properties>
+    <WMSContactOrganization type="QString"></WMSContactOrganization>
     <properties name="WMSContactPerson" type="QString"></properties>
+    <WMSContactPerson type="QString"></WMSContactPerson>
     <properties name="WMSContactPhone" type="QString"></properties>
+    <WMSContactPhone type="QString"></WMSContactPhone>
     <properties name="WMSContactPosition" type="QString"></properties>
+    <WMSContactPosition type="QString"></WMSContactPosition>
     <properties name="WMSDefaultMapUnitsPerMm" type="double">1</properties>
+    <WMSDefaultMapUnitsPerMm type="double">1</WMSDefaultMapUnitsPerMm>
     <properties name="WMSFeatureInfoUseAttributeFormSettings" type="bool">false</properties>
+    <WMSFeatureInfoUseAttributeFormSettings type="bool">false</WMSFeatureInfoUseAttributeFormSettings>
     <properties name="WMSFees" type="QString">conditions unknown</properties>
+    <WMSFees type="QString">conditions unknown</WMSFees>
     <properties name="WMSHTMLFeatureInfoUseOnlyMaptip" type="bool">false</properties>
+    <WMSHTMLFeatureInfoUseOnlyMaptip type="bool">false</WMSHTMLFeatureInfoUseOnlyMaptip>
     <properties name="WMSImageQuality" type="int">90</properties>
+    <WMSImageQuality type="int">90</WMSImageQuality>
     <properties name="WMSKeywordList" type="QStringList">
       <value></value>
     </properties>
+    <WMSKeywordList type="QStringList">
+      <value></value>
+    </WMSKeywordList>
     <properties name="WMSMaxAtlasFeatures" type="int">1</properties>
+    <WMSMaxAtlasFeatures type="int">1</WMSMaxAtlasFeatures>
     <properties name="WMSOnlineResource" type="QString"></properties>
+    <WMSOnlineResource type="QString"></WMSOnlineResource>
     <properties name="WMSPrecision" type="QString">8</properties>
+    <WMSPrecision type="QString">8</WMSPrecision>
     <properties name="WMSRootName" type="QString"></properties>
+    <WMSRootName type="QString"></WMSRootName>
     <properties name="WMSSegmentizeFeatureInfoGeometry" type="bool">false</properties>
+    <WMSSegmentizeFeatureInfoGeometry type="bool">false</WMSSegmentizeFeatureInfoGeometry>
     <properties name="WMSServiceAbstract" type="QString"></properties>
+    <WMSServiceAbstract type="QString"></WMSServiceAbstract>
     <properties name="WMSServiceCapabilities" type="bool">false</properties>
+    <WMSServiceCapabilities type="bool">false</WMSServiceCapabilities>
     <properties name="WMSServiceTitle" type="QString"></properties>
+    <WMSServiceTitle type="QString"></WMSServiceTitle>
     <properties name="WMSSkipNameForGroup" type="bool">false</properties>
+    <WMSSkipNameForGroup type="bool">false</WMSSkipNameForGroup>
     <properties name="WMSTileBuffer" type="int">0</properties>
+    <WMSTileBuffer type="int">0</WMSTileBuffer>
     <properties name="WMSUrl" type="QString"></properties>
+    <WMSUrl type="QString"></WMSUrl>
     <properties name="WMSUseLayerIDs" type="bool">false</properties>
+    <WMSUseLayerIDs type="bool">false</WMSUseLayerIDs>
     <properties name="WMTSGrids">
       <properties name="CRS" type="QStringList"/>
+      <CRS type="QStringList"/>
       <properties name="Config" type="QStringList"/>
+      <Config type="QStringList"/>
     </properties>
+    <WMTSGrids>
+      <properties name="CRS" type="QStringList"/>
+      <CRS type="QStringList"/>
+      <properties name="Config" type="QStringList"/>
+      <Config type="QStringList"/>
+    </WMTSGrids>
     <properties name="WMTSJpegLayers">
       <properties name="Group" type="QStringList"/>
+      <Group type="QStringList"/>
       <properties name="Layer" type="QStringList"/>
+      <Layer type="QStringList"/>
       <properties name="Project" type="bool">false</properties>
+      <Project type="bool">false</Project>
     </properties>
+    <WMTSJpegLayers>
+      <properties name="Group" type="QStringList"/>
+      <Group type="QStringList"/>
+      <properties name="Layer" type="QStringList"/>
+      <Layer type="QStringList"/>
+      <properties name="Project" type="bool">false</properties>
+      <Project type="bool">false</Project>
+    </WMTSJpegLayers>
     <properties name="WMTSLayers">
       <properties name="Group" type="QStringList"/>
+      <Group type="QStringList"/>
       <properties name="Layer" type="QStringList"/>
+      <Layer type="QStringList"/>
       <properties name="Project" type="bool">false</properties>
+      <Project type="bool">false</Project>
     </properties>
+    <WMTSLayers>
+      <properties name="Group" type="QStringList"/>
+      <Group type="QStringList"/>
+      <properties name="Layer" type="QStringList"/>
+      <Layer type="QStringList"/>
+      <properties name="Project" type="bool">false</properties>
+      <Project type="bool">false</Project>
+    </WMTSLayers>
     <properties name="WMTSMinScale" type="int">5000</properties>
+    <WMTSMinScale type="int">5000</WMTSMinScale>
     <properties name="WMTSPngLayers">
       <properties name="Group" type="QStringList"/>
+      <Group type="QStringList"/>
       <properties name="Layer" type="QStringList"/>
+      <Layer type="QStringList"/>
       <properties name="Project" type="bool">false</properties>
+      <Project type="bool">false</Project>
     </properties>
+    <WMTSPngLayers>
+      <properties name="Group" type="QStringList"/>
+      <Group type="QStringList"/>
+      <properties name="Layer" type="QStringList"/>
+      <Layer type="QStringList"/>
+      <properties name="Project" type="bool">false</properties>
+      <Project type="bool">false</Project>
+    </WMTSPngLayers>
     <properties name="WMTSUrl" type="QString"></properties>
+    <WMTSUrl type="QString"></WMTSUrl>
+    <properties name="Digitizing">
+      <properties name="AvoidIntersectionsMode" type="int">0</properties>
+      <AvoidIntersectionsMode type="int">0</AvoidIntersectionsMode>
+    </properties>
+    <Digitizing>
+      <properties name="AvoidIntersectionsMode" type="int">0</properties>
+      <AvoidIntersectionsMode type="int">0</AvoidIntersectionsMode>
+    </Digitizing>
+    <properties name="Gui">
+      <properties name="CanvasColorBluePart" type="int">255</properties>
+      <CanvasColorBluePart type="int">255</CanvasColorBluePart>
+      <properties name="CanvasColorGreenPart" type="int">255</properties>
+      <CanvasColorGreenPart type="int">255</CanvasColorGreenPart>
+      <properties name="CanvasColorRedPart" type="int">255</properties>
+      <CanvasColorRedPart type="int">255</CanvasColorRedPart>
+      <properties name="SelectionColorAlphaPart" type="int">255</properties>
+      <SelectionColorAlphaPart type="int">255</SelectionColorAlphaPart>
+      <properties name="SelectionColorBluePart" type="int">0</properties>
+      <SelectionColorBluePart type="int">0</SelectionColorBluePart>
+      <properties name="SelectionColorGreenPart" type="int">255</properties>
+      <SelectionColorGreenPart type="int">255</SelectionColorGreenPart>
+      <properties name="SelectionColorRedPart" type="int">255</properties>
+      <SelectionColorRedPart type="int">255</SelectionColorRedPart>
+    </properties>
+    <Gui>
+      <properties name="CanvasColorBluePart" type="int">255</properties>
+      <CanvasColorBluePart type="int">255</CanvasColorBluePart>
+      <properties name="CanvasColorGreenPart" type="int">255</properties>
+      <CanvasColorGreenPart type="int">255</CanvasColorGreenPart>
+      <properties name="CanvasColorRedPart" type="int">255</properties>
+      <CanvasColorRedPart type="int">255</CanvasColorRedPart>
+      <properties name="SelectionColorAlphaPart" type="int">255</properties>
+      <SelectionColorAlphaPart type="int">255</SelectionColorAlphaPart>
+      <properties name="SelectionColorBluePart" type="int">0</properties>
+      <SelectionColorBluePart type="int">0</SelectionColorBluePart>
+      <properties name="SelectionColorGreenPart" type="int">255</properties>
+      <SelectionColorGreenPart type="int">255</SelectionColorGreenPart>
+      <properties name="SelectionColorRedPart" type="int">255</properties>
+      <SelectionColorRedPart type="int">255</SelectionColorRedPart>
+    </Gui>
+    <properties name="Legend">
+      <properties name="filterByMap" type="bool">false</properties>
+      <filterByMap type="bool">false</filterByMap>
+    </properties>
+    <Legend>
+      <properties name="filterByMap" type="bool">false</properties>
+      <filterByMap type="bool">false</filterByMap>
+    </Legend>
+    <properties name="Macros">
+      <properties name="pythonCode" type="QString"></properties>
+      <pythonCode type="QString"></pythonCode>
+    </properties>
+    <Macros>
+      <properties name="pythonCode" type="QString"></properties>
+      <pythonCode type="QString"></pythonCode>
+    </Macros>
+    <properties name="Measure">
+      <properties name="Ellipsoid" type="QString">EPSG:7030</properties>
+      <Ellipsoid type="QString">EPSG:7030</Ellipsoid>
+    </properties>
+    <Measure>
+      <properties name="Ellipsoid" type="QString">EPSG:7030</properties>
+      <Ellipsoid type="QString">EPSG:7030</Ellipsoid>
+    </Measure>
+    <properties name="Measurement">
+      <properties name="AreaUnits" type="QString">m2</properties>
+      <AreaUnits type="QString">m2</AreaUnits>
+      <properties name="DistanceUnits" type="QString">meters</properties>
+      <DistanceUnits type="QString">meters</DistanceUnits>
+      <properties name="ScaleMethod" type="QString">HorizontalMiddle</properties>
+      <ScaleMethod type="QString">HorizontalMiddle</ScaleMethod>
+    </properties>
+    <Measurement>
+      <properties name="AreaUnits" type="QString">m2</properties>
+      <AreaUnits type="QString">m2</AreaUnits>
+      <properties name="DistanceUnits" type="QString">meters</properties>
+      <DistanceUnits type="QString">meters</DistanceUnits>
+      <properties name="ScaleMethod" type="QString">HorizontalMiddle</properties>
+      <ScaleMethod type="QString">HorizontalMiddle</ScaleMethod>
+    </Measurement>
+    <properties name="PAL">
+      <properties name="CandidatesLinePerCM" type="double">5</properties>
+      <CandidatesLinePerCM type="double">5</CandidatesLinePerCM>
+      <properties name="CandidatesPolygonPerCM" type="double">2.5</properties>
+      <CandidatesPolygonPerCM type="double">2.5</CandidatesPolygonPerCM>
+      <properties name="DrawLabelMetrics" type="bool">false</properties>
+      <DrawLabelMetrics type="bool">false</DrawLabelMetrics>
+      <properties name="DrawRectOnly" type="bool">false</properties>
+      <DrawRectOnly type="bool">false</DrawRectOnly>
+      <properties name="DrawUnplaced" type="bool">false</properties>
+      <DrawUnplaced type="bool">false</DrawUnplaced>
+      <properties name="PlacementEngineVersion" type="int">1</properties>
+      <PlacementEngineVersion type="int">1</PlacementEngineVersion>
+      <properties name="SearchMethod" type="int">0</properties>
+      <SearchMethod type="int">0</SearchMethod>
+      <properties name="ShowingAllLabels" type="bool">false</properties>
+      <ShowingAllLabels type="bool">false</ShowingAllLabels>
+      <properties name="ShowingCandidates" type="bool">false</properties>
+      <ShowingCandidates type="bool">false</ShowingCandidates>
+      <properties name="ShowingPartialsLabels" type="bool">true</properties>
+      <ShowingPartialsLabels type="bool">true</ShowingPartialsLabels>
+      <properties name="TextFormat" type="int">0</properties>
+      <TextFormat type="int">0</TextFormat>
+      <properties name="UnplacedColor" type="QString">255,0,0,255,rgb:1,0,0,1</properties>
+      <UnplacedColor type="QString">255,0,0,255,rgb:1,0,0,1</UnplacedColor>
+    </properties>
+    <PAL>
+      <properties name="CandidatesLinePerCM" type="double">5</properties>
+      <CandidatesLinePerCM type="double">5</CandidatesLinePerCM>
+      <properties name="CandidatesPolygonPerCM" type="double">2.5</properties>
+      <CandidatesPolygonPerCM type="double">2.5</CandidatesPolygonPerCM>
+      <properties name="DrawLabelMetrics" type="bool">false</properties>
+      <DrawLabelMetrics type="bool">false</DrawLabelMetrics>
+      <properties name="DrawRectOnly" type="bool">false</properties>
+      <DrawRectOnly type="bool">false</DrawRectOnly>
+      <properties name="DrawUnplaced" type="bool">false</properties>
+      <DrawUnplaced type="bool">false</DrawUnplaced>
+      <properties name="PlacementEngineVersion" type="int">1</properties>
+      <PlacementEngineVersion type="int">1</PlacementEngineVersion>
+      <properties name="SearchMethod" type="int">0</properties>
+      <SearchMethod type="int">0</SearchMethod>
+      <properties name="ShowingAllLabels" type="bool">false</properties>
+      <ShowingAllLabels type="bool">false</ShowingAllLabels>
+      <properties name="ShowingCandidates" type="bool">false</properties>
+      <ShowingCandidates type="bool">false</ShowingCandidates>
+      <properties name="ShowingPartialsLabels" type="bool">true</properties>
+      <ShowingPartialsLabels type="bool">true</ShowingPartialsLabels>
+      <properties name="TextFormat" type="int">0</properties>
+      <TextFormat type="int">0</TextFormat>
+      <properties name="UnplacedColor" type="QString">255,0,0,255,rgb:1,0,0,1</properties>
+      <UnplacedColor type="QString">255,0,0,255,rgb:1,0,0,1</UnplacedColor>
+    </PAL>
+    <properties name="Paths">
+      <properties name="Absolute" type="bool">false</properties>
+      <Absolute type="bool">false</Absolute>
+    </properties>
+    <Paths>
+      <properties name="Absolute" type="bool">false</properties>
+      <Absolute type="bool">false</Absolute>
+    </Paths>
+    <properties name="PositionPrecision">
+      <properties name="Automatic" type="bool">true</properties>
+      <Automatic type="bool">true</Automatic>
+      <properties name="DecimalPlaces" type="int">2</properties>
+      <DecimalPlaces type="int">2</DecimalPlaces>
+    </properties>
+    <PositionPrecision>
+      <properties name="Automatic" type="bool">true</properties>
+      <Automatic type="bool">true</Automatic>
+      <properties name="DecimalPlaces" type="int">2</properties>
+      <DecimalPlaces type="int">2</DecimalPlaces>
+    </PositionPrecision>
+    <properties name="RenderMapTile" type="bool">false</properties>
+    <RenderMapTile type="bool">false</RenderMapTile>
+    <properties name="SpatialRefSys">
+      <properties name="ProjectionsEnabled" type="int">1</properties>
+      <ProjectionsEnabled type="int">1</ProjectionsEnabled>
+    </properties>
+    <SpatialRefSys>
+      <properties name="ProjectionsEnabled" type="int">1</properties>
+      <ProjectionsEnabled type="int">1</ProjectionsEnabled>
+    </SpatialRefSys>
+    <properties name="WCSLayers" type="QStringList"/>
+    <WCSLayers type="QStringList"/>
+    <properties name="WCSUrl" type="QString"></properties>
+    <WCSUrl type="QString"></WCSUrl>
+    <properties name="WFSLayers" type="QStringList"/>
+    <WFSLayers type="QStringList"/>
+    <properties name="WFSTLayers">
+      <properties name="Delete" type="QStringList"/>
+      <Delete type="QStringList"/>
+      <properties name="Insert" type="QStringList"/>
+      <Insert type="QStringList"/>
+      <properties name="Update" type="QStringList"/>
+      <Update type="QStringList"/>
+    </properties>
+    <WFSTLayers>
+      <properties name="Delete" type="QStringList"/>
+      <Delete type="QStringList"/>
+      <properties name="Insert" type="QStringList"/>
+      <Insert type="QStringList"/>
+      <properties name="Update" type="QStringList"/>
+      <Update type="QStringList"/>
+    </WFSTLayers>
+    <properties name="WFSUrl" type="QString"></properties>
+    <WFSUrl type="QString"></WFSUrl>
+    <properties name="WMSAccessConstraints" type="QString">None</properties>
+    <WMSAccessConstraints type="QString">None</WMSAccessConstraints>
+    <properties name="WMSAddLayerGroupsLegendGraphic" type="bool">false</properties>
+    <WMSAddLayerGroupsLegendGraphic type="bool">false</WMSAddLayerGroupsLegendGraphic>
+    <properties name="WMSAddWktGeometry" type="bool">false</properties>
+    <WMSAddWktGeometry type="bool">false</WMSAddWktGeometry>
+    <properties name="WMSContactMail" type="QString"></properties>
+    <WMSContactMail type="QString"></WMSContactMail>
+    <properties name="WMSContactOrganization" type="QString"></properties>
+    <WMSContactOrganization type="QString"></WMSContactOrganization>
+    <properties name="WMSContactPerson" type="QString"></properties>
+    <WMSContactPerson type="QString"></WMSContactPerson>
+    <properties name="WMSContactPhone" type="QString"></properties>
+    <WMSContactPhone type="QString"></WMSContactPhone>
+    <properties name="WMSContactPosition" type="QString"></properties>
+    <WMSContactPosition type="QString"></WMSContactPosition>
+    <properties name="WMSDefaultMapUnitsPerMm" type="double">1</properties>
+    <WMSDefaultMapUnitsPerMm type="double">1</WMSDefaultMapUnitsPerMm>
+    <properties name="WMSFeatureInfoUseAttributeFormSettings" type="bool">false</properties>
+    <WMSFeatureInfoUseAttributeFormSettings type="bool">false</WMSFeatureInfoUseAttributeFormSettings>
+    <properties name="WMSFees" type="QString">conditions unknown</properties>
+    <WMSFees type="QString">conditions unknown</WMSFees>
+    <properties name="WMSHTMLFeatureInfoUseOnlyMaptip" type="bool">false</properties>
+    <WMSHTMLFeatureInfoUseOnlyMaptip type="bool">false</WMSHTMLFeatureInfoUseOnlyMaptip>
+    <properties name="WMSImageQuality" type="int">90</properties>
+    <WMSImageQuality type="int">90</WMSImageQuality>
+    <properties name="WMSKeywordList" type="QStringList">
+      <value></value>
+    </properties>
+    <WMSKeywordList type="QStringList">
+      <value></value>
+    </WMSKeywordList>
+    <properties name="WMSMaxAtlasFeatures" type="int">1</properties>
+    <WMSMaxAtlasFeatures type="int">1</WMSMaxAtlasFeatures>
+    <properties name="WMSOnlineResource" type="QString"></properties>
+    <WMSOnlineResource type="QString"></WMSOnlineResource>
+    <properties name="WMSPrecision" type="QString">8</properties>
+    <WMSPrecision type="QString">8</WMSPrecision>
+    <properties name="WMSRootName" type="QString"></properties>
+    <WMSRootName type="QString"></WMSRootName>
+    <properties name="WMSSegmentizeFeatureInfoGeometry" type="bool">false</properties>
+    <WMSSegmentizeFeatureInfoGeometry type="bool">false</WMSSegmentizeFeatureInfoGeometry>
+    <properties name="WMSServiceAbstract" type="QString"></properties>
+    <WMSServiceAbstract type="QString"></WMSServiceAbstract>
+    <properties name="WMSServiceCapabilities" type="bool">false</properties>
+    <WMSServiceCapabilities type="bool">false</WMSServiceCapabilities>
+    <properties name="WMSServiceTitle" type="QString"></properties>
+    <WMSServiceTitle type="QString"></WMSServiceTitle>
+    <properties name="WMSSkipNameForGroup" type="bool">false</properties>
+    <WMSSkipNameForGroup type="bool">false</WMSSkipNameForGroup>
+    <properties name="WMSTileBuffer" type="int">0</properties>
+    <WMSTileBuffer type="int">0</WMSTileBuffer>
+    <properties name="WMSUrl" type="QString"></properties>
+    <WMSUrl type="QString"></WMSUrl>
+    <properties name="WMSUseLayerIDs" type="bool">false</properties>
+    <WMSUseLayerIDs type="bool">false</WMSUseLayerIDs>
+    <properties name="WMTSGrids">
+      <properties name="CRS" type="QStringList"/>
+      <CRS type="QStringList"/>
+      <properties name="Config" type="QStringList"/>
+      <Config type="QStringList"/>
+    </properties>
+    <WMTSGrids>
+      <properties name="CRS" type="QStringList"/>
+      <CRS type="QStringList"/>
+      <properties name="Config" type="QStringList"/>
+      <Config type="QStringList"/>
+    </WMTSGrids>
+    <properties name="WMTSJpegLayers">
+      <properties name="Group" type="QStringList"/>
+      <Group type="QStringList"/>
+      <properties name="Layer" type="QStringList"/>
+      <Layer type="QStringList"/>
+      <properties name="Project" type="bool">false</properties>
+      <Project type="bool">false</Project>
+    </properties>
+    <WMTSJpegLayers>
+      <properties name="Group" type="QStringList"/>
+      <Group type="QStringList"/>
+      <properties name="Layer" type="QStringList"/>
+      <Layer type="QStringList"/>
+      <properties name="Project" type="bool">false</properties>
+      <Project type="bool">false</Project>
+    </WMTSJpegLayers>
+    <properties name="WMTSLayers">
+      <properties name="Group" type="QStringList"/>
+      <Group type="QStringList"/>
+      <properties name="Layer" type="QStringList"/>
+      <Layer type="QStringList"/>
+      <properties name="Project" type="bool">false</properties>
+      <Project type="bool">false</Project>
+    </properties>
+    <WMTSLayers>
+      <properties name="Group" type="QStringList"/>
+      <Group type="QStringList"/>
+      <properties name="Layer" type="QStringList"/>
+      <Layer type="QStringList"/>
+      <properties name="Project" type="bool">false</properties>
+      <Project type="bool">false</Project>
+    </WMTSLayers>
+    <properties name="WMTSMinScale" type="int">5000</properties>
+    <WMTSMinScale type="int">5000</WMTSMinScale>
+    <properties name="WMTSPngLayers">
+      <properties name="Group" type="QStringList"/>
+      <Group type="QStringList"/>
+      <properties name="Layer" type="QStringList"/>
+      <Layer type="QStringList"/>
+      <properties name="Project" type="bool">false</properties>
+      <Project type="bool">false</Project>
+    </properties>
+    <WMTSPngLayers>
+      <properties name="Group" type="QStringList"/>
+      <Group type="QStringList"/>
+      <properties name="Layer" type="QStringList"/>
+      <Layer type="QStringList"/>
+      <properties name="Project" type="bool">false</properties>
+      <Project type="bool">false</Project>
+    </WMTSPngLayers>
+    <properties name="WMTSUrl" type="QString"></properties>
+    <WMTSUrl type="QString"></WMTSUrl>
   </properties>
   <dataDefinedServerProperties>
     <Option type="Map">
@@ -993,7 +1919,7 @@ def my_form_open(dialog, layer, feature):
   <Sensors/>
   <ProjectViewSettings UseProjectScales="0" rotation="0">
     <Scales/>
-    <DefaultViewExtent xmax="40.22073206277738677" xmin="19.88596508027400489" ymax="31.83868869376127719" ymin="21.39903403021133954">
+    <DefaultViewExtent xmax="41.56756109245239372" xmin="20.29684130890526106" ymax="32.5690105749504113" ymin="21.69232971318522729">
       <spatialrefsys nativeFormat="Wkt">
         <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
         <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
@@ -1007,7 +1933,7 @@ def my_form_open(dialog, layer, feature):
       </spatialrefsys>
     </DefaultViewExtent>
   </ProjectViewSettings>
-  <ProjectStyleSettings DefaultSymbolOpacity="1" RandomizeDefaultSymbolColor="1" colorModel="Rgb" iccProfileId="attachment:///" projectStyleId="attachment:///LYzvCz_styles.db">
+  <ProjectStyleSettings DefaultSymbolOpacity="1" RandomizeDefaultSymbolColor="1" colorModel="Rgb" iccProfileId="attachment:///QGIS4-uDnGzI" projectStyleId="attachment:///stXnqF_styles.db">
     <databases/>
   </ProjectStyleSettings>
   <ProjectTimeSettings cumulativeTemporalRange="0" frameRate="1" timeStep="1" timeStepUnit="h" totalMovieFrames="100"/>
@@ -1058,7 +1984,7 @@ def my_form_open(dialog, layer, feature):
       </spatialrefsys>
     </CoordinateCustomCrs>
   </ProjectDisplaySettings>
-  <ProjectGpsSettings autoAddTrackVertices="0" autoCommitFeatures="0" destinationFollowsActiveLayer="1" destinationLayer="ADM_ADM_1_4fbd9fd1_5762_44aa_b0df_14aebbf45fa2" destinationLayerName="gadm41_EGY — ADM_ADM_1" destinationLayerProvider="ogr" destinationLayerSource="E:/Project/Egypt-Transport-Tourism-Project/Layers/Basemap/gadm41_EGY.gpkg|layername=ADM_ADM_1">
+  <ProjectGpsSettings autoAddTrackVertices="0" autoCommitFeatures="0" destinationFollowsActiveLayer="1" destinationLayer="Landmarks_4cc88e74_71ca_4995_9300_97cf49722aa9" destinationLayerName="Landmarks" destinationLayerProvider="ogr" destinationLayerSource="C:\Users\hh\Egypt-Tourism-Transport-Project\Layers\Landmarks\Landmarks.shp">
     <timeStampFields/>
   </ProjectGpsSettings>
 </qgis>
